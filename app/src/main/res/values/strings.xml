@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AhBtMa Optimizer</string>
+    
+    <!-- Main Screen -->
+    <string name="title_home">Tối Ưu Hóa</string>
+    <string name="title_memory">Bộ Nhớ</string>
+    <string name="title_battery">Pin</string>
+    <string name="title_storage">Lưu Trữ</string>
+    <string name="title_apps">Ứng Dụng</string>
+    <string name="title_settings">Cài Đặt</string>
+    
+    <!-- Actions -->
+    <string name="action_clean">Dọn Dẹp</string>
+    <string name="action_optimize">Tối Ưu</string>
+    <string name="action_boost">Tăng Tốc</string>
+    <string name="action_cancel">Hủy</string>
+    
+    <!-- Status -->
+    <string name="status_analyzing">Đang phân tích...</string>
+    <string name="status_cleaning">Đang dọn dẹp...</string>
+    <string name="status_completed">Hoàn thành!</string>
+    <string name="status_error">Có lỗi xảy ra</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Cấp quyền bắt buộc</string>
+    <string name="permission_storage">Cần quyền truy cập lưu trữ</string>
+    <string name="permission_usage_stats">Cần quyền xem thống kê sử dụng</string>
+</resources>
